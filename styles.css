@@ -1,0 +1,35 @@
+h2 {
+  text-align: center;
+  color: rgb(135, 0, 88);
+}
+.form-container {
+  background-color: hsl(335, 100%, 92%);
+  border-radius: 20px;
+  padding: 10px;
+  width: auto;
+}
+label {
+  margin: 5px;
+  color: hsl(326, 86%, 23%);
+  font-size: 18px;
+}
+textarea {
+  width: 96%;
+  padding: 8px;
+  margin-bottom: 9px;
+}
+input {
+  width: 96%;
+  padding: 8px;
+  margin-bottom: 19px;
+}
+button {
+  background-color: rgb(246, 169, 184);
+  font-size: 19px;
+  border: none;
+  padding: 6px;
+  border-radius: 8px;
+}
+button:hover {
+  background-color: rgb(219, 98, 122);
+}
